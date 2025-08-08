@@ -1,16 +1,38 @@
-## Hi there 👋
+# Hi, I'm Victor 👋
+Rust & Cloud Developer | AWS | MySQL | Shopify API Integrations
 
-<!--
-**victorshyam/victorshyam** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+## 🚀 About Me
+- 🦀 Rust backend developer specializing in AWS Lambda & cloud-native apps
+- 💾 Experienced with MySQL optimization, Solr indexing, and API integrations
+- 🛍 Worked extensively with Shopify's APIs and automation
+- ☁ Strong experience with AWS services (S3, Secrets Manager, SQS, EFS, ECS)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🛠 Skills
+- **Languages:** Rust, Node.js, Python, SQL
+- **Databases:** MySQL, Solr
+- **Cloud:** AWS Lambda, S3, ECS, EFS
+- **Other:** REST APIs, CSV/JSON processing, Git
+
+---
+
+## 💼 Experience
+**Backend Developer** @ Company Name  
+*Jan 2022 – Present*  
+- Built AWS Lambda-based data processing pipelines in Rust
+- Integrated Shopify order & metafield APIs with Node.js
+
+---
+
+## 📌 Projects
+- **[Rust AWS Lambda S3 Processor](https://github.com/YourUsername/project1)** – Processed CSV files from S3 in Lambda
+- **[Shopify Order Fulfillment Tool](https://github.com/YourUsername/project2)** – Automated cross-store order fulfillment
+
+---
+
+## 📫 Contact Me
+- Email: you@example.com
+- LinkedIn: [linkedin.com/in/yourprofile](https://linkedin.com/in/yourprofile)
